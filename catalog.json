@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T23:52:14.4487172Z",
+  "updated": "2026-12-24T23:53:17.1794545Z",
   "sections": [
     {
       "id": "master",
@@ -30,7 +30,8 @@
   ],
   "featured": [
     "sacramento",
-    "nightmar-t"
+    "nightmar-t",
+    "goblin-invasion"
   ],
   "news": [],
   "games": {
