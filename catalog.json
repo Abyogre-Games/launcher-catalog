@@ -1,0 +1,234 @@
+{
+  "schema": 1,
+  "updated": "2026-12-24T15:37:33.8016274Z",
+  "sections": [
+    {
+      "id": "master",
+      "title": "Proyectos del máster",
+      "games": [
+        "sacramento",
+        "nightmar-t",
+        "goblin-invasion",
+        "human-revenge"
+      ]
+    },
+    {
+      "id": "clase",
+      "title": "Proyectos de clase",
+      "games": [
+        "endless-curse"
+      ]
+    },
+    {
+      "id": "jams",
+      "title": "Game Jams",
+      "games": [
+        "yetilette"
+      ]
+    }
+  ],
+  "featured": [
+    "sacramento",
+    "nightmar-t"
+  ],
+  "news": [
+    {
+      "game": "nightmar-t",
+      "label": "¡Nuevo juego!",
+      "text": "Ya puedes jugar a Nightmar-T: puzles en primera persona, tensión y humor en un supermercado post-apocalíptico."
+    }
+  ],
+  "games": {
+    "nightmar-t": {
+      "name": "Nightmar-T",
+      "genre": "Puzles en 1ª persona",
+      "description": "Te quedas dormido cuadrando precios en la oficina del súper y despiertas en su versión post-apocalíptica. Con una pistola de códigos de barras y una IA con demasiada personalidad, toca encontrar 5 baterías y escapar.",
+      "status": "public",
+      "color": "#ff7070",
+      "image": "nightmar-t-portada-20fddf715a.jpg",
+      "logo": "nightmar-t-logo-2d54765687.png",
+      "video": "nightmar-t-video-0a02792daa.mp4",
+      "versions": [
+        {
+          "v": "2.0.4",
+          "date": "2026-12-24",
+          "files": {
+            "windows": {
+              "url": "https://github.com/Abyogre-Games/nightmar-t/releases/download/v2.0.4/Nightmar-T-Windows.zip",
+              "size": 710457005,
+              "installed": 1623708202,
+              "sha256": "88d9ad8459b69b3f111b14a8a4155d4f352949b187e0260bef94ff0bff36a82c",
+              "exe": "Nightmar-T.exe"
+            }
+          }
+        }
+      ]
+    },
+    "sacramento": {
+      "name": "Sacramento",
+      "genre": "RPG souls-like",
+      "description": "Has sido elegido como tributo para la Vápula. Sobrevive a unas tierras devastadas por la corrupción y convierte esa misma energía oscura en tu mejor arma.",
+      "status": "locked",
+      "color": "#f0b0ff",
+      "team": "Velvet Studios",
+      "credits": [
+        {
+          "title": "Programación / Diseño",
+          "names": [
+            "Abraham Román Gómez",
+            "Álvaro Pérez Ortega"
+          ]
+        },
+        {
+          "title": "2D",
+          "names": [
+            "Lorena García Alonso",
+            "María Machín Suárez"
+          ]
+        },
+        {
+          "title": "3D",
+          "names": [
+            "Alejandro Ruiz Martín",
+            "Rubén de la Torre López",
+            "María Ángeles Toscano Benjumea"
+          ]
+        }
+      ],
+      "image": "sacramento-portada-2f2dabe1f4.jpg",
+      "logo": "sacramento-logo-0b01b92c8f.png",
+      "video": "sacramento-video-a32be2171f.mp4",
+      "versions": []
+    },
+    "endless-curse": {
+      "name": "Endless Curse",
+      "genre": "Action RPG",
+      "description": "Una maldición te matará al llegar las 20:00. Tu única salida: volver una y otra vez a las 12:00 del mismo día y usar ese bucle para romperla.",
+      "status": "public",
+      "color": "#7cc4ff",
+      "image": "endless-curse-portada-75554bad9b.jpg",
+      "logo": "endless-curse-logo-02dc077444.png",
+      "video": "endless-curse-video-77c47e4b78.mp4",
+      "versions": [
+        {
+          "v": "1.0.0",
+          "date": "2026-12-24",
+          "files": {
+            "windows": {
+              "url": "https://github.com/Abyogre-Games/endless-curse/releases/download/v1.0.0/EndlessCurse-Windows.zip",
+              "size": 94363574,
+              "installed": 201489755,
+              "sha256": "89d4a7cfc3f7237ea6aabd91b810eaf9975d77724714a0d046edd7e4e8d0be76",
+              "exe": "EndlessCurse.exe"
+            }
+          }
+        }
+      ]
+    },
+    "human-revenge": {
+      "name": "Human Revenge",
+      "genre": "Twin-Stick Shooter",
+      "description": "Escolta la torre de oxígeno por un planeta alienígena y conviértelo, oleada tras oleada, en un lugar donde la humanidad pueda respirar.",
+      "status": "public",
+      "color": "#ffc9ee",
+      "image": "human-revenge-portada-8601db522e.jpg",
+      "logo": "human-revenge-logo-e31b364006.png",
+      "video": "human-revenge-video-626a1b8545.mp4",
+      "versions": [
+        {
+          "v": "1.0.0",
+          "date": "2026-12-24",
+          "files": {
+            "windows": {
+              "url": "https://github.com/Abyogre-Games/human-revenge/releases/download/v1.0.0/HumanRevenge-Windows.zip",
+              "size": 103703956,
+              "installed": 363315037,
+              "sha256": "85df3e8eb86f5ca03dc13cbc75d10b678d598b956cd85eaa644e7a20c722efe0",
+              "exe": "Human Revenge.exe"
+            }
+          }
+        }
+      ]
+    },
+    "goblin-invasion": {
+      "name": "Goblin Invasion",
+      "genre": "Endless Runner",
+      "description": "Cansado de ser el enemigo más débil de la mazmorra, un goblin decide reunir a los suyos y formar una ola de goblins imparable.",
+      "status": "public",
+      "color": "#7dff8a",
+      "image": "goblin-invasion-portada-57ef2def81.jpg",
+      "logo": "goblin-invasion-logo-db00ed24e0.png",
+      "video": "goblin-invasion-video-d9332e480f.mp4",
+      "versions": [
+        {
+          "v": "1.0.0",
+          "date": "2026-12-24",
+          "files": {
+            "windows": {
+              "url": "https://github.com/Abyogre-Games/goblin-invasion/releases/download/v1.0.0/GoblinInvasion-Windows.zip",
+              "size": 45169984,
+              "installed": 123916704,
+              "sha256": "4dcf88df586e7ae09cd64a0b0aaa7d3908b6093e0f7d224d9ebfe3b161aaffb6",
+              "exe": "GoblinInvasion.exe"
+            }
+          }
+        }
+      ]
+    },
+    "yetilette": {
+      "name": "Yetilette",
+      "genre": "Minijuegos",
+      "description": "Es Navidad y te ha tocado hacerle el regalo del amigo invisible a Enner el Yeti. Recorre la aldea, supera los minijuegos y arregla la Yetilette antes de entregarla.",
+      "status": "public",
+      "color": "#4df3ff",
+      "team": "FullBacon Games",
+      "credits": [
+        {
+          "title": "Programación",
+          "names": [
+            "Abraham Román Gómez",
+            "Eduardo Ruiz Ocaña"
+          ]
+        },
+        {
+          "title": "Diseño",
+          "names": [
+            "César Moreno De Mingo"
+          ]
+        },
+        {
+          "title": "2D",
+          "names": [
+            "Marina García Iglesias",
+            "Jim Sergio Rosales"
+          ]
+        },
+        {
+          "title": "3D",
+          "names": [
+            "Ludmilla Franchetti de Andrade",
+            "Samuel Mihai Chirita Guerra"
+          ]
+        }
+      ],
+      "image": "yetilette-portada-4aec284119.jpg",
+      "logo": "yetilette-logo-5282e09e08.png",
+      "video": "yetilette-video-027256ffc3.mp4",
+      "versions": [
+        {
+          "v": "1.0.0",
+          "date": "2026-12-24",
+          "files": {
+            "windows": {
+              "url": "https://github.com/Abyogre-Games/yetilette/releases/download/v1.0.0/Yetilette-Windows.zip",
+              "size": 160336552,
+              "installed": 677068232,
+              "sha256": "9cc919c4db800fb5ecb749f2c3f32c8f4abbf3b87820c09455ca8d48813f6214",
+              "exe": "Yetilette.exe"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
