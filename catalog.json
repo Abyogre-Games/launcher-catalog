@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T23:34:34.8229161Z",
+  "updated": "2026-12-24T23:52:14.4487172Z",
   "sections": [
     {
       "id": "master",
@@ -16,7 +16,8 @@
       "id": "clase",
       "title": "Proyectos de clase",
       "games": [
-        "endless-curse"
+        "endless-curse",
+        "joe-s-farm"
       ]
     },
     {
@@ -219,6 +220,29 @@
               "installed": 677068232,
               "sha256": "9cc919c4db800fb5ecb749f2c3f32c8f4abbf3b87820c09455ca8d48813f6214",
               "exe": "Yetilette.exe"
+            }
+          }
+        }
+      ]
+    },
+    "joe-s-farm": {
+      "name": "Joe´s Farm",
+      "genre": "Beat´em Up",
+      "description": "Un extraño virus está mutando a todos los animales del mundo en temibles bestias que intentan conquistarlo. Tendrás que ponerte en la piel de Joe para enfrentarte a ellos y proteger tu granja.",
+      "status": "public",
+      "color": "#572700",
+      "image": "joe-s-farm-portada-6a1562b2db136a5bbaaf69b1f897564c.jpg",
+      "versions": [
+        {
+          "v": "1.0.0",
+          "date": "2026-12-24",
+          "files": {
+            "windows": {
+              "url": "https://github.com/Abyogre-Games/joe-s-farm/releases/download/v1.0.0/Joe.s.Farm-Windows.zip",
+              "size": 266494394,
+              "installed": 3016692884,
+              "sha256": "2366297b69746c69a41b0fcf5748d157df002fc0147593ecd1b60de45536de1d",
+              "exe": "Joe's Farm.exe"
             }
           }
         }
