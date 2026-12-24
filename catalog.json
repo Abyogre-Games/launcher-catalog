@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T17:21:06.9641049Z",
+  "updated": "2026-12-24T23:34:34.8229161Z",
   "sections": [
     {
       "id": "master",
@@ -31,13 +31,7 @@
     "sacramento",
     "nightmar-t"
   ],
-  "news": [
-    {
-      "game": "nightmar-t",
-      "label": "¡Nuevo juego!",
-      "text": "Ya puedes jugar a Nightmar-T: puzles en primera persona, tensión y humor en un supermercado post-apocalíptico."
-    }
-  ],
+  "news": [],
   "games": {
     "nightmar-t": {
       "name": "Nightmar-T",
