@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T01:03:30.8291734Z",
+  "updated": "2026-12-25T14:28:44.1862253Z",
   "sections": [
     {
       "id": "master",
@@ -25,7 +25,9 @@
       "title": "Game Jams",
       "games": [
         "yetilette",
-        "ecos-del-carnaval"
+        "monopolio-navideno",
+        "ecos-del-carnaval",
+        "metal-chest"
       ]
     }
   ],
@@ -269,6 +271,86 @@
               "installed": 669103096,
               "sha256": "3134b77dcabc12124726f5d325ddd3dd02a2bbde58bf7b9422b824f4d334b9db",
               "exe": "Ecos del Carnaval.exe"
+            }
+          }
+        }
+      ]
+    },
+    "monopolio-navideno": {
+      "name": "Monopolio Navideño",
+      "genre": "First Person Shooter",
+      "description": "Papá Noel quiere acabar con la festividad de los Reyes Magos, y para ello tendrá que eliminar el Portal de Belén. Elige tu rey favorito y defiéndete contra los elfos de Papá Noel.",
+      "status": "public",
+      "color": "#ff301a",
+      "team": "Másters",
+      "image": "monopolio-navideno-portada-2cb1328b74e5aab794ebed5ee82f96f9.jpg",
+      "logo": "monopolio-navideno-logo-32b050ddfc7ff99a2df87ce57644479d.png",
+      "versions": [
+        {
+          "v": "1.0.1",
+          "date": "2026-12-25",
+          "files": {
+            "windows": {
+              "url": "https://github.com/Abyogre-Games/monopolio-navideno/releases/download/v1.0.1/Monopolio.Navideno-Windows.zip",
+              "size": 331990368,
+              "installed": 1200579874,
+              "sha256": "8fb359a258dda8c22b2643350d1a75d16cc8e837ad16f6d527775d8e46c79c21",
+              "exe": "Monopolio Navide�o.exe"
+            }
+          }
+        }
+      ]
+    },
+    "metal-chest": {
+      "name": "Metal Chest",
+      "genre": "Sigilo",
+      "description": "En Metal Chest controlarás a un monstruo, ya clásico, de los videojuegos de fantasía; un mímico. Habitas una gran mazmorra en la cual, para sobrevivir, la única forma es devorar a aventureros y guerreros distraídos, de lo contrario morirás de hambre.",
+      "status": "public",
+      "color": "#170042",
+      "team": "FullBaconGames",
+      "credits": [
+        {
+          "title": "Programación",
+          "names": [
+            "Abraham Román Gómez",
+            "Eduardo Ruíz Ocaña",
+            "José Miguel Vila Pardo"
+          ]
+        },
+        {
+          "title": "Diseño",
+          "names": [
+            "César Moreno de Mingo"
+          ]
+        },
+        {
+          "title": "3D",
+          "names": [
+            "Ludmilla Franchetti de Andrade",
+            "Andrea Nardiz Morales",
+            "Christian Ponce Marchante",
+            "Álvaro Jesús Calderón Gamboa"
+          ]
+        },
+        {
+          "title": "2D",
+          "names": [
+            "Sofía Vanhanen Polishchuck"
+          ]
+        }
+      ],
+      "image": "metal-chest-portada-44e5fd2f855b8e049829aa1f5c8b9f5e.jpg",
+      "versions": [
+        {
+          "v": "1.0.0",
+          "date": "2026-12-25",
+          "files": {
+            "windows": {
+              "url": "https://github.com/Abyogre-Games/metal-chest/releases/download/v1.0.0/Metal.Chest-Windows.zip",
+              "size": 305608195,
+              "installed": 847674221,
+              "sha256": "6fef3a4a6ad9892eaecf76d8e53ff679373c31ae4407c58d3b2f19f08649230f",
+              "exe": "MetalChest.exe"
             }
           }
         }
