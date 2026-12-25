@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T14:28:44.1862253Z",
+  "updated": "2026-12-25T15:04:19.9291695Z",
   "sections": [
     {
       "id": "master",
@@ -105,6 +105,7 @@
       "description": "Una maldición te matará al llegar las 20:00. Tu única salida: volver una y otra vez a las 12:00 del mismo día y usar ese bucle para romperla.",
       "status": "public",
       "color": "#7cc4ff",
+      "company": "Abyogre",
       "image": "endless-curse-portada-75554bad9b.jpg",
       "logo": "endless-curse-logo-02dc077444.png",
       "video": "endless-curse-video-77c47e4b78.mp4",
@@ -130,6 +131,7 @@
       "description": "Escolta la torre de oxígeno por un planeta alienígena y conviértelo, oleada tras oleada, en un lugar donde la humanidad pueda respirar.",
       "status": "public",
       "color": "#ffc9ee",
+      "company": "Abyogre",
       "image": "human-revenge-portada-8601db522e.jpg",
       "logo": "human-revenge-logo-e31b364006.png",
       "video": "human-revenge-video-626a1b8545.mp4",
@@ -155,6 +157,7 @@
       "description": "Cansado de ser el enemigo más débil de la mazmorra, un goblin decide reunir a los suyos y formar una ola de goblins imparable.",
       "status": "public",
       "color": "#7dff8a",
+      "company": "Abyogre",
       "image": "goblin-invasion-portada-57ef2def81.jpg",
       "logo": "goblin-invasion-logo-db00ed24e0.png",
       "video": "goblin-invasion-video-d9332e480f.mp4",
@@ -181,6 +184,7 @@
       "status": "public",
       "color": "#4df3ff",
       "team": "FullBacon Games",
+      "company": "FullBaconGames",
       "credits": [
         {
           "title": "Programación",
@@ -235,6 +239,7 @@
       "description": "Un extraño virus está mutando a todos los animales del mundo en temibles bestias que intentan conquistarlo. Tendrás que ponerte en la piel de Joe para enfrentarte a ellos y proteger tu granja.",
       "status": "public",
       "color": "#572700",
+      "company": "Abyogre",
       "image": "joe-s-farm-portada-6a1562b2db136a5bbaaf69b1f897564c.jpg",
       "versions": [
         {
@@ -308,6 +313,7 @@
       "status": "public",
       "color": "#170042",
       "team": "FullBaconGames",
+      "company": "FullBaconGames",
       "credits": [
         {
           "title": "Programación",
