@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T00:32:49.2987980Z",
+  "updated": "2026-12-25T00:50:08.2285132Z",
   "sections": [
     {
       "id": "master",
@@ -24,7 +24,8 @@
       "id": "jams",
       "title": "Game Jams",
       "games": [
-        "yetilette"
+        "yetilette",
+        "ecos-del-carnaval"
       ]
     }
   ],
@@ -244,6 +245,30 @@
               "installed": 3016692884,
               "sha256": "2366297b69746c69a41b0fcf5748d157df002fc0147593ecd1b60de45536de1d",
               "exe": "Joe's Farm.exe"
+            }
+          }
+        }
+      ]
+    },
+    "ecos-del-carnaval": {
+      "name": "Ecos del Carnaval",
+      "genre": "Puzles",
+      "description": "Un ritual vudú en pleno Mardi Gras desata el fin del mundo. Cruza la calle de punta a punta con cinco cartas al azar: cada máscara esconde una catástrofe distinta. Muere, memoriza qué provoca cada una y esquiva el peligro para llegar a salvo.",
+      "status": "public",
+      "color": "#a7ff8f",
+      "team": "Másters",
+      "image": "ecos-del-carnaval-portada-fd6338ea10e9280be925e111df53c2c4.jpg",
+      "versions": [
+        {
+          "v": "1.0.1",
+          "date": "2026-12-25",
+          "files": {
+            "windows": {
+              "url": "https://github.com/Abyogre-Games/ecos-del-carnaval/releases/download/v1.0.1/Ecos.del.Carnaval-Windows.zip",
+              "size": 193846063,
+              "installed": 669103096,
+              "sha256": "3134b77dcabc12124726f5d325ddd3dd02a2bbde58bf7b9422b824f4d334b9db",
+              "exe": "Ecos del Carnaval.exe"
             }
           }
         }
