@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T15:04:19.9291695Z",
+  "updated": "2026-12-26T14:20:59.8694214Z",
   "sections": [
     {
       "id": "master",
@@ -27,7 +27,8 @@
         "yetilette",
         "monopolio-navideno",
         "ecos-del-carnaval",
-        "metal-chest"
+        "metal-chest",
+        "temple-treason"
       ]
     }
   ],
@@ -46,7 +47,7 @@
       "color": "#ff7070",
       "image": "nightmar-t-portada-20fddf715a.jpg",
       "logo": "nightmar-t-logo-2d54765687.png",
-      "video": "nightmar-t-video-0a02792daa.mp4",
+      "video": "nightmar-t-video-e3e535d506db2db7cf4d043544424a85.mp4",
       "versions": [
         {
           "v": "2.0.4",
@@ -263,7 +264,7 @@
       "description": "Un ritual vudú en pleno Mardi Gras desata el fin del mundo. Cruza la calle de punta a punta con cinco cartas al azar: cada máscara esconde una catástrofe distinta. Muere, memoriza qué provoca cada una y esquiva el peligro para llegar a salvo.",
       "status": "public",
       "color": "#a7ff8f",
-      "team": "Másters",
+      "team": "Quickcraft Games",
       "image": "ecos-del-carnaval-portada-fd6338ea10e9280be925e111df53c2c4.jpg",
       "versions": [
         {
@@ -357,6 +358,61 @@
               "installed": 847674221,
               "sha256": "6fef3a4a6ad9892eaecf76d8e53ff679373c31ae4407c58d3b2f19f08649230f",
               "exe": "MetalChest.exe"
+            }
+          }
+        }
+      ]
+    },
+    "temple-treason": {
+      "name": "Temple Treason",
+      "genre": "Puzles",
+      "description": "Explorando el templo perdido de Itzá con tus otros dos compañeros eres traicionado por Misha, tu compañero que te acompaño al templo, empujándote por un hueco para quedarse el tesoro. Ahora tendrás que escapar del templo y recuperar el tesoro.",
+      "status": "public",
+      "color": "#ffc18f",
+      "team": "FullBaconGames",
+      "company": "FullBaconGames",
+      "product": "Temple Treason",
+      "credits": [
+        {
+          "title": "Programación",
+          "names": [
+            "Abraham Román Gómez",
+            "Eduardo Ruíz Ocaña"
+          ]
+        },
+        {
+          "title": "Diseño",
+          "names": [
+            "César Moreno de Mingo",
+            "Javier Eliesen Cuevas Santana"
+          ]
+        },
+        {
+          "title": "3D",
+          "names": [
+            "Samuel Chirita Guerra",
+            "Misha Koshelenko"
+          ]
+        },
+        {
+          "title": "2D",
+          "names": [
+            "Álvaro Calderón Gamboa"
+          ]
+        }
+      ],
+      "image": "temple-treason-portada-112b77e528409ca4b538aacd69d06ce0.jpg",
+      "versions": [
+        {
+          "v": "1.0.2",
+          "date": "2026-12-25",
+          "files": {
+            "windows": {
+              "url": "https://github.com/Abyogre-Games/temple-treason/releases/download/v1.0.2/Temple-Treason-Windows.zip",
+              "size": 105170302,
+              "installed": 291318927,
+              "sha256": "4a6b7c83c27f0c1f084d399035aaccfec512fb55ab53cae0b406c35bb496e918",
+              "exe": "Temple Treason.exe"
             }
           }
         }
